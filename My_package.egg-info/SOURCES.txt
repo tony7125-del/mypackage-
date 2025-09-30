@@ -1,0 +1,9 @@
+setup.py
+My_package/MyModule.py
+My_package/__init__.py
+My_package.egg-info/PKG-INFO
+My_package.egg-info/SOURCES.txt
+My_package.egg-info/dependency_links.txt
+My_package.egg-info/requires.txt
+My_package.egg-info/top_level.txt
+test/test.py
